@@ -101,7 +101,25 @@ h2 {
     background-color: #333;
     transform: translateY(-3px);
 }
+/* NEW: Skill Icons Styling */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding-top: 1rem; /* Adds some space below the title */
+}
 
+.skills-container img {
+    width: 65px;
+    height: 65px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.skills-container img:hover {
+    transform: scale(1.2) translateY(-5px); /* Makes the icon grow and lift up */
+}
 /* Projects Section Styling */
 .projects-container {
     display: flex;
