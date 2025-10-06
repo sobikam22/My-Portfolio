@@ -1,13 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Name | Software Developer</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOBIKA | PORTFOLIO</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="manifest" href="site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
 
+    <main>
+      <section id="hero">
+        <div class="hero-content">
+          <h1>SOBIKA M</h1>
+          <p>I'm an <span id="typed-text"></span></p>
+          <a href="my-resume.pdf" class="btn-resume" target="_blank"
+            >Download Resume</a
+          >
+        </div>
+      </section>
+
+      <section id="about" class="hidden">
+        <h2>About Me</h2>
+        <p>
+          Hello! I am a passionate and driven computer science student. My
+          journey into technology started with a deep curiosity for how things
+          work, and now I'm eager to build impactful software. I thrive on
+          solving complex problems and am constantly learning new technologies
+          to improve my skills.
+        </p>
+      </section>
+
+      <section id="projects" class="hidden">
+        <h2>Projects</h2>
+        <div class="projects-container">
+          <div class="project-card">
+            <img
+              src="https://via.placeholder.com/350x200"
+              alt="Project 1 Screenshot"
+            />
+            <h3>My Portfolio Website</h3>
+            <p>
+              The very website you are looking at. Designed and built from
+              scratch to showcase my skills in front-end development using HTML
+              and modern CSS.
+            </p>
+            <div class="project-links">
+              <a href="#_your_github_repo_link" target="_blank">View Code</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img
+              src="https://via.placeholder.com/350x200"
+              alt="Project 2 Screenshot"
+            />
+            <h3>Project Title 2</h3>
+            <p>
+              A brief description of another cool project you will build. Maybe
+              a weather app, a to-do list, or a blog platform. Placeholder for
+              now!
+            </p>
+            <div class="project-links">
+              <a href="#" target="_blank">View Code</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+<a href="#hero" id="scrollTopBtn" title="Go to top">↑</a>
+   <footer id="contact">
+    <h2>Get In Touch</h2>
+    <p>I'm always open to new opportunities and collaborations.</p>
+    <a href="mailto:your.email@example.com" class="footer-link">sobikam22.email@example.com</a>
+    
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/sobika-m-549a1b32a/" target="_blank" class="footer-link">LinkedIn</a>
+        <a href="https://github.com/sobikam22" target="_blank" class="footer-link">GitHub</a>
+    </div>
+</footer>
+     <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>

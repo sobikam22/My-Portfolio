@@ -1,0 +1,265 @@
+/* Add smooth scrolling behavior to the page */
+html {
+    scroll-behavior: smooth;
+}
+
+/* General Body Styles - Consolidated */
+body {
+    font-family: 'Roboto', sans-serif; /* Using our Google Font for the main text */
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Headings Styling */
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif; /* Using our Google Font for headings */
+}
+
+/* Navigation Bar */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    padding: 1rem 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 1.5rem;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00bcd4;
+}
+
+/* Hero Section Styling */
+#hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    background-color: #e9e9e9;
+}
+
+h1 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+}
+
+#hero p {
+    font-size: 1.5rem;
+    color: #555;
+    min-height: 2.2rem; /* Added to prevent layout shift from typing animation */
+}
+
+/* General Section Styling */
+section {
+    padding: 6rem 2rem;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Resume Button Styling */
+.btn-resume {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.8rem 2rem;
+    background-color: #00bcd4;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-resume:hover {
+    background-color: #333;
+    transform: translateY(-3px);
+}
+
+/* Projects Section Styling */
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: left;
+    width: 350px;
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-card h3 {
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin: 0;
+}
+
+.project-card p {
+    padding: 0 1rem 1rem 1rem;
+    margin: 0;
+    font-size: 1rem;
+    color: #555;
+}
+
+.project-links {
+    padding: 0 1rem 1rem 1rem;
+}
+
+.project-links a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #00bcd4;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.project-links a:hover {
+    background-color: #333;
+    color: white;
+}
+
+/* Footer/Contact Styling */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+footer a {
+    color: #00bcd4;
+    text-decoration: none;
+}
+/* Add to the footer/contact section of style.css */
+.social-links {
+    margin-top: 1rem;
+}
+
+.social-links a {
+    margin: 0 0.5rem; /* Adds space between the links */
+    font-weight: bold;
+}
+/* Styling for Scroll Animations */
+.hidden {
+    opacity: 0;
+    filter: blur(5px); /* Optional: Adds a nice blur effect */
+    transform: translateX(-100%); /* Elements will slide in from the left */
+    transition: all 1s; /* The animation will take 1 second */
+}
+
+.show {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateX(0);
+}
+/* Scroll to Top Button Styling */
+#scrollTopBtn {
+    display: none; /* Hidden by default */
+    position: fixed; /* Keep it in view while scrolling */
+    bottom: 20px;
+    right: 30px;
+    z-index: 99;
+    border: none;
+    outline: none;
+    background-color: #00bcd4;
+    color: white;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 50%; /* Makes it a circle */
+    font-size: 18px;
+    line-height: 1;
+    text-decoration: none;
+    transition: background-color 0.3s, opacity 0.5s;
+}
+
+#scrollTopBtn:hover {
+    background-color: #333;
+}
+
+/* ========================================= */
+/* MEDIA QUERIES                            */
+/* ========================================= */
+
+/* For tablets and smaller desktops (screens less than 992px wide) */
+@media screen and (max-width: 992px) {
+    h1 {
+        font-size: 3rem;
+    }
+
+    h2 {
+        font-size: 2.2rem;
+    }
+
+    .project-card {
+        width: 320px;
+    }
+}
+
+/* For mobile phones (screens less than 768px wide) */
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    nav ul li {
+        margin: 0 1rem;
+    }
+
+    section {
+        padding: 4rem 1rem;
+    }
+
+    .projects-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card {
+        width: 90%;
+        max-width: 350px;
+    }
+}
