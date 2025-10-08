@@ -18,13 +18,14 @@
   </head>
   <body>
     <nav>
-      <ul>
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+  <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skillset</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
 
     <main>
       <section id="hero">
@@ -59,41 +60,39 @@
   </div>
 </section>
       <section id="projects" class="hidden">
-        <h2>Projects</h2>
-        <div class="projects-container">
-          <div class="project-card">
-            <img
-              src="https://via.placeholder.com/350x200"
-              alt="Project 1 Screenshot"
-            />
-            <h3>My Portfolio Website</h3>
-            <p>
-              The very website you are looking at. Designed and built from
-              scratch to showcase my skills in front-end development using HTML
-              and modern CSS.
-            </p>
-            <div class="project-links">
-              <a href="#_your_github_repo_link" target="_blank">View Code</a>
-            </div>
-          </div>
+  <h2>Projects</h2>
+  <div class="projects-container">
 
-          <div class="project-card">
-            <img
-              src="https://via.placeholder.com/350x200"
-              alt="Project 2 Screenshot"
-            />
-            <h3>Project Title 2</h3>
-            <p>
-              A brief description of another cool project you will build. Maybe
-              a weather app, a to-do list, or a blog platform. Placeholder for
-              now!
-            </p>
-            <div class="project-links">
-              <a href="#" target="_blank">View Code</a>
-            </div>
-          </div>
-        </div>
-      </section>
+    <div 
+      class="project-card" 
+      data-image="images/Project1.png" 
+      data-title="My Portfolio Website" 
+      data-description="The very website you are looking at..." 
+      data-code-link="https://github.com/sobikam22/your-portfolio-repo"
+      data-tech="HTML, CSS, JavaScript"
+    >
+      <img src="images/Project1.png" alt="Project 1 Screenshot" />
+      <h3>My Portfolio Website</h3>
+      <p>The very website you are looking at...</p>
+      <div class="project-links">...</div>
+    </div>
+
+    <div 
+      class="project-card" 
+      data-image="images/Project2.png" 
+      data-title="Project Title 2" 
+      data-description="A brief description of another cool project..."
+      data-code-link="#"
+      data-tech="Java, Python, SQL"
+    >
+      <img src="images/Project2.png" alt="Project 2 Screenshot" />
+      <h3>Project Title 2</h3>
+      <p>A brief description of another cool project...</p>
+      <div class="project-links">...</div>
+    </div>
+
+  </div>
+</section>
     </main>
 <a href="#hero" id="scrollTopBtn" title="Go to top">↑</a>
    <footer id="contact">
@@ -108,5 +107,22 @@
 </footer>
      <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
     <script src="script.js"></script>
+    <div id="projectModal" class="modal">
+  <div class="modal-content">
+    <span class="close-button">&times;</span>
+    <img id="modalImage" src="" alt="Project Image" />
+    <h3 id="modalTitle"></h3>
+    <p id="modalDescription"></p>
+    <div id="modalTechContainer" class="modal-tech">
+  </div>
+    <div class="modal-links">
+      <a id="modalCodeLink" href="#" target="_blank">View Code</a>
+      </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+<script src="script.js"></script>
+
   </body>
 </html>
